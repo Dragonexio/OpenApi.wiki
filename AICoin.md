@@ -124,7 +124,7 @@
     
         | 字段名 | 数据类型 | 说明 |
         | --- | --- | --- |
-        | symbol_id | int | 要获取的symbol_id，同时获取多个用`,`分隔
+        | symbol_id | int | 要获取的symbol_id
     - 返回值data信息：
     
         | 字段名 | 数据类型 | 说明 |
@@ -234,7 +234,7 @@
     
         | 字段名 | 数据类型 | 说明 |
         | --- | --- | --- |
-        | symbol_id | string | 要获取的symbol_id，同时获取多个用`,`分隔
+        | symbol_id | string | 要获取的symbol_id
     - 返回值data信息：
     
         | 字段名 | 数据类型 | 说明 |
