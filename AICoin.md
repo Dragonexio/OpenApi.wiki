@@ -119,7 +119,7 @@
         
 1. 获取买卖盘
     - 请求方式：GET
-    - url：`https://{host}/api/aicoin/market/real/`
+    - url：`https://{host}/api/aicoin/market/buy_sell/`
     - 传入值：
     
         | 字段名 | 数据类型 | 说明 |
