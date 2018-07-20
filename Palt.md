@@ -29,7 +29,7 @@
             volume | string | 交易数量
 
 1. 提现
-    - 请求方式：GET
+    - 请求方式：POST
     - url: `https://{host}/api/pal/coin/withdraw/`
     - 传入值
 
@@ -60,7 +60,7 @@
             status | int | 提现状态：1-待审核、2-转账中、3-转账成功、4-转账失败、5-转账审核未通过
             
 1. 获取充值列表
-    - 请求方式：GET
+    - 请求方式：POST
     - url: `https://{host}/api/v1/coin/prepay/history/`
     - 传入值
 
@@ -99,7 +99,7 @@
             
 
 1. 获取提现列表
-    - 请求方式：GET
+    - 请求方式：POST
     - url: `https://{host}/api/v1/coin/withdraw/history/`
     - 传入值
 
